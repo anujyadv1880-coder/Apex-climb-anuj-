@@ -1,0 +1,10 @@
+{
+  "appId": "com.apexclimb.hillracing",
+  "appName": "Apex Climb",
+  "webDir": "dist",
+  "backgroundColor": "#0c0a09",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0c0a09"
+  }
+}
